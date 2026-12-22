@@ -2,8 +2,8 @@
 # Bruno-Alumn/homebrew-thockbox (Casks/thockbox.rb); this copy is the source.
 # `make cask` sets the version and sha256 from the release disk image.
 cask "thockbox" do
-  version "2.0.1"
-  sha256 "833c2fc6dc613d5a5be580d46f10ecbe43fa9195ed4d6f7419f3e7a13722a344"
+  version "2.1.0"
+  sha256 "4c164bee9375b0d2e02cd822abaeca34eea0a3ce3f92120b1fa8496fdc2159dd"
 
   url "https://github.com/Bruno-Alumn/ThockBox/releases/download/v#{version}/ThockBox-#{version}.dmg"
   name "ThockBox"
@@ -26,10 +26,6 @@ cask "thockbox" do
   ]
 
   caveats <<~EOS
-    ThockBox isn't notarized by Apple. The first time you open it, macOS
-    asks whether to open it: choose Open, or allow it in System Settings →
-    Privacy & Security → Open Anyway.
-
     ThockBox needs Accessibility access to hear key presses. It asks on
     first launch.
   EOS
